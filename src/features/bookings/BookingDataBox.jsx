@@ -117,7 +117,7 @@ function BookingDataBox({ booking }) {
 		guests: {
 			fullName: guestName,
 			email,
-			country,
+			nationality,
 			countryFlag,
 			nationalID,
 		},
@@ -146,7 +146,9 @@ function BookingDataBox({ booking }) {
 			<Section>
 				<Guest>
 					{countryFlag && (
-						<Flag src={countryFlag} alt={`Flag of ${country}`} />
+						<Flag aria-label={`Flag of ${nationality}`}>
+							{countryFlag}
+						</Flag>
 					)}
 					<p>
 						{guestName}{" "}
