@@ -55,8 +55,7 @@ function SignupForm() {
 
 			<FormRow
 				label="Password (min 8 characters)"
-				error={errors?.password?.message}
-			>
+				error={errors?.password?.message}>
 				<Input
 					type="password"
 					id="password"
@@ -74,8 +73,7 @@ function SignupForm() {
 
 			<FormRow
 				label="Repeat password"
-				error={errors?.passwordConfirm?.message}
-			>
+				error={errors?.passwordConfirm?.message}>
 				<Input
 					type="password"
 					id="passwordConfirm"
@@ -96,8 +94,7 @@ function SignupForm() {
 					variation="secondary"
 					onClick={reset}
 					disabled={isSigningUp}
-					type="reset"
-				>
+					type="reset">
 					Cancel
 				</Button>
 				<Button disabled={isSigningUp}>Create new user</Button>

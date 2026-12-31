@@ -11,8 +11,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
 		<StyleSheetManager shouldForwardProp={() => true}>
 			<ErrorBoundary
 				FallbackComponent={ErrorFallback}
-				onReset={() => window.location.replace("/")}
-			>
+				onReset={() => window.location.replace("/")}>
 				<App />
 			</ErrorBoundary>
 		</StyleSheetManager>

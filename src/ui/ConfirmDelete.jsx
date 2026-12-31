@@ -41,7 +41,7 @@ function ConfirmDelete({ resourceName, onConfirm, disabled, onCloseModal }) {
 					variation="danger"
 					disabled={disabled}
 					onClick={() => {
-						onConfirm(), onCloseModal();
+						(onConfirm(), onCloseModal());
 					}}>
 					Delete
 				</Button>

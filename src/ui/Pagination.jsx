@@ -101,15 +101,13 @@ function Pagination({ count }) {
 			<Buttons>
 				<PaginationButton
 					onClick={prevPage}
-					disabled={currentPage === 1}
-				>
+					disabled={currentPage === 1}>
 					<HiChevronLeft />
 					<span>Previous</span>
 				</PaginationButton>
 				<PaginationButton
 					onClick={nextPage}
-					disabled={currentPage === pageCount}
-				>
+					disabled={currentPage === pageCount}>
 					<span>Next</span>
 					<HiChevronRight />
 				</PaginationButton>

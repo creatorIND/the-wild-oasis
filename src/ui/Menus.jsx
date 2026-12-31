@@ -77,8 +77,7 @@ function Menus({ children }) {
 
 	return (
 		<MenusContext.Provider
-			value={{ openId, open, close, position, setPosition }}
-		>
+			value={{ openId, open, close, position, setPosition }}>
 			{children}
 		</MenusContext.Provider>
 	);

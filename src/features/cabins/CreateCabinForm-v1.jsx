@@ -50,8 +50,7 @@ function CreateCabinForm() {
 
 			<FormRow
 				label="Maximum capacity"
-				error={errors?.maxCapacity?.message}
-			>
+				error={errors?.maxCapacity?.message}>
 				<Input
 					type="number"
 					id="maxCapacity"
@@ -68,8 +67,7 @@ function CreateCabinForm() {
 
 			<FormRow
 				label="Regular price"
-				error={errors?.regularPrice?.message}
-			>
+				error={errors?.regularPrice?.message}>
 				<Input
 					type="number"
 					id="regularPrice"
@@ -101,8 +99,7 @@ function CreateCabinForm() {
 
 			<FormRow
 				label="Description for website"
-				error={errors?.description?.message}
-			>
+				error={errors?.description?.message}>
 				<Textarea
 					type="number"
 					id="description"

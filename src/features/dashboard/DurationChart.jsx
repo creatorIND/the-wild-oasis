@@ -162,8 +162,7 @@ function DurationChart({ confirmedStays }) {
 						outerRadius={110}
 						cx="40%"
 						cy="50%"
-						paddingAngle={3}
-					>
+						paddingAngle={3}>
 						{data.map((entry) => (
 							<Cell
 								fill={entry.color}

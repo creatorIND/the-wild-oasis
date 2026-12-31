@@ -88,8 +88,7 @@ function CheckinBooking() {
 							setAddBreakfast((add) => !add);
 							setConfirmPaid(false);
 						}}
-						id="breakfast"
-					>
+						id="breakfast">
 						Want to add breakfast for{" "}
 						{formatCurrency(optionalBreakfastPrice)}?
 					</Checkbox>
@@ -101,25 +100,23 @@ function CheckinBooking() {
 					checked={confirmPaid}
 					onChange={() => setConfirmPaid((confirm) => !confirm)}
 					id="confirm"
-					disabled={confirmPaid || isCheckingIn}
-				>
+					disabled={confirmPaid || isCheckingIn}>
 					I confirm that {guests.fullName} has paid the total amount
 					of{" "}
 					{!addBreakfast
 						? formatCurrency(totalPrice)
 						: `${formatCurrency(
 								totalPrice + optionalBreakfastPrice
-						  )} (${formatCurrency(totalPrice)} + ${formatCurrency(
+							)} (${formatCurrency(totalPrice)} + ${formatCurrency(
 								optionalBreakfastPrice
-						  )})`}
+							)})`}
 				</Checkbox>
 			</Box>
 
 			<ButtonGroup>
 				<Button
 					disabled={!confirmPaid || isCheckingIn}
-					onClick={handleCheckin}
-				>
+					onClick={handleCheckin}>
 					Check in booking #{bookingId}
 				</Button>
 				<Button variation="secondary" onClick={moveBack}>
